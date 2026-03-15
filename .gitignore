@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+
+# Keys and secrets
+**/*.key
+**/*.pem
+**/secrets*
+
+# OpenClaw internal
+.openclaw/
+
+# Node modules (if any)
+node_modules/
+
+# Logs
+*.log
